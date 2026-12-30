@@ -70,7 +70,7 @@ I am committed to contributing to this journey, not just for the technology itse
     <span class="timeline-period">2024-now</span> &middot;
     <span class="timeline-role">LLM Agent</span> &mdash;
     <a href="https://icml.cc/virtual/2026/poster/65641" target="_blank" rel="noopener noreferrer">EvolveR</a> (ICML),
-    <a href="https://arxiv.org/abs/2505.16582" target="_blank" rel="noopener noreferrer">O²-Searcher</a> (TMLR),
+    <a href="https://openreview.net/pdf?id=rbIKFKFEeU" target="_blank" rel="noopener noreferrer">O²-Searcher</a> (TMLR),
     <a href="https://doi.org/10.18653/v1/2026.findings-acl.1522" target="_blank" rel="noopener noreferrer">Interactive Experience Refinement</a> (ACL Findings),
     <a href="https://doi.org/10.18653/v1/2026.findings-acl.1505" target="_blank" rel="noopener noreferrer">The Agent’s First Day</a> (ACL Findings),
     <a href="https://arxiv.org/abs/2512.03627" target="_blank" rel="noopener noreferrer">MemVerse</a> (EACL Findings),
@@ -91,7 +91,7 @@ I am committed to contributing to this journey, not just for the technology itse
     <a href="https://doi.org/10.1609/aaai.v40i41.40789" target="_blank" rel="noopener noreferrer">LeanRAG</a> (AAAI),
     <a href="https://doi.org/10.18653/2026.emnlp-main.308" target="_blank" rel="noopener noreferrer">SemFlowRAG</a> (EMNLP),
     <a href="https://doi.org/10.18653/2026.findings-emnlp.817" target="_blank" rel="noopener noreferrer">IA-RAG</a> (EMNLP Findings),
-    <a href="https://arxiv.org/abs/2506.00783" target="_blank" rel="noopener noreferrer">KG-TRACES</a> (TMLR),
+    <a href="https://openreview.net/pdf?id=4Zbz0nNwAb" target="_blank" rel="noopener noreferrer">KG-TRACES</a> (TMLR),
     <a href="https://doi.org/10.1109/iccv51701.2025.00099" target="_blank" rel="noopener noreferrer">Multimodal KG Construction</a> (ICCV),
     <a href="https://doi.org/10.1007/s11432-024-4231-5" target="_blank" rel="noopener noreferrer">InternVL 1.5</a> (SCIS),
     <a href="https://iclr.cc/virtual/2025/poster/32063" target="_blank" rel="noopener noreferrer">OmniCorpus</a> (ICLR),
