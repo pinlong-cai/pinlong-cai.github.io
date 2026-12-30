@@ -35,7 +35,7 @@ I am committed to contributing to this journey, not just for the technology itse
 <div class="timeline">
   <div class="timeline-item">
     <div class="timeline-header"><span class="timeline-period">2021 - Now</span> · <span class="timeline-role">Research Scientist</span> · <a href="https://www.shlab.org.cn">Shanghai Artificial Intelligence Laboratory</a></div>
-    <div class="timeline-desc">Knowledge Engine, Large Multimodal Model, Autonomous Driving</div>
+    <div class="timeline-desc">LLM Agent, Knowledge Engine, Autonomous Driving</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-header"><span class="timeline-period">2020 - 2021</span> · <span class="timeline-role">Standard & Strategy Engineer</span> · <a href="https://www.zte.com.cn/global/index.html">ZTE Corporation</a></div>
