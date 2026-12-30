@@ -65,53 +65,79 @@ I am committed to contributing to this journey, not just for the technology itse
 
 <div class="timeline">
 
+  <div class="timeline-header">
+    <span class="timeline-period">2024-now</span> &middot;
+    <span class="timeline-role">LLM Agent</span> &mdash;
+    <a href="https://icml.cc/virtual/2026/poster/65641" target="_blank" rel="noopener noreferrer">EvolveR</a> (ICML),
+    <a href="https://arxiv.org/abs/2505.16582" target="_blank" rel="noopener noreferrer">O²-Searcher</a> (TMLR),
+    <a href="https://doi.org/10.18653/v1/2026.findings-acl.1522" target="_blank" rel="noopener noreferrer">Interactive Experience Refinement</a> (ACL Findings),
+    <a href="https://doi.org/10.18653/v1/2026.findings-acl.1505" target="_blank" rel="noopener noreferrer">The Agent’s First Day</a> (ACL Findings),
+    <a href="https://arxiv.org/abs/2512.03627" target="_blank" rel="noopener noreferrer">MemVerse</a> (EACL Findings),
+    <a href="https://arxiv.org/abs/2605.30144" target="_blank" rel="noopener noreferrer">AgentSchool</a> (arXiv),
+    <a href="https://arxiv.org/abs/2611.12762" target="_blank" rel="noopener noreferrer">Sage-Taiyi</a> (arXiv),
+    <a href="https://arxiv.org/abs/2610.28578" target="_blank" rel="noopener noreferrer">Sage-A1.5</a> (arXiv),
+    <a href="https://doi.org/10.18653/2026.emnlp-main.1466" target="_blank" rel="noopener noreferrer">IterCAD</a> (EMNLP),
+    <a href="https://arxiv.org/abs/2607.05123" target="_blank" rel="noopener noreferrer">AssemCAD</a> (arXiv),
+    <a href="https://arxiv.org/abs/2606.13239" target="_blank" rel="noopener noreferrer">ComAct</a> (arXiv),
+    <a href="https://arxiv.org/abs/2607.28050" target="_blank" rel="noopener noreferrer">IndustryForge-27B</a> (arXiv).
+  </div>
+</div>
 
 <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Nov, 2026&nbsp;</span> · <span class="timeline-role">Sage-Taiyi</span> (A metacognitive architecture for scientific discovery) has been released (<a href="https://arxiv.org/abs/2611.12762">Technical Report</a> and <a href="https://alpha-innovator.github.io/Sage-Taiyi/">Homepage</a>)</div>
+  <div class="timeline-header">
+    <span class="timeline-period">2024-now</span> &middot;
+    <span class="timeline-role">Knowledge System</span> &mdash;
+    <a href="https://doi.org/10.1609/aaai.v40i41.40789" target="_blank" rel="noopener noreferrer">LeanRAG</a> (AAAI),
+    <a href="https://doi.org/10.18653/2026.emnlp-main.308" target="_blank" rel="noopener noreferrer">SemFlowRAG</a> (EMNLP),
+    <a href="https://doi.org/10.18653/2026.findings-emnlp.817" target="_blank" rel="noopener noreferrer">IA-RAG</a> (EMNLP Findings),
+    <a href="https://arxiv.org/abs/2506.00783" target="_blank" rel="noopener noreferrer">KG-TRACES</a> (TMLR),
+    <a href="https://doi.org/10.1109/iccv51701.2025.00099" target="_blank" rel="noopener noreferrer">Multimodal KG Construction</a> (ICCV),
+    <a href="https://doi.org/10.1007/s11432-024-4231-5" target="_blank" rel="noopener noreferrer">InternVL 1.5</a> (SCIS),
+    <a href="https://iclr.cc/virtual/2025/poster/32063" target="_blank" rel="noopener noreferrer">OmniCorpus</a> (ICLR),
+    <a href="https://iclr.cc/virtual/2026/poster/10008535" target="_blank" rel="noopener noreferrer">Vision Encoder Redundancy</a> (ICLR),
+    <a href="https://doi.org/10.1038/s41597-025-05518-3" target="_blank" rel="noopener noreferrer">DeepInnovation AI</a> (Sci Data).
+  </div>
 </div>
- 
+
 <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Oct, 2026&nbsp;</span> · <span class="timeline-role">Sage-A1.5</span> (A 35B MoE agentic model for long-horizon execution and scientific exploration with capability composition) has been released (<a href="https://arxiv.org/abs/2610.28578">Technical Report</a> and <a href="https://huggingface.co/InternScience/Sage-A1.5">HuggingFace</a>)</div>
+  <div class="timeline-header">
+    <span class="timeline-period">2021-2025</span> &middot;
+    <span class="timeline-role">Autonomous Vehicle</span> &mdash;
+    <a href="https://iclr.cc/virtual/2024/poster/18729" target="_blank" rel="noopener noreferrer">DiLu</a> (ICLR),
+    <a href="https://doi.org/10.52202/079017-3918" target="_blank" rel="noopener noreferrer">LeapAD</a> (NeurIPS),
+    <a href="https://doi.org/10.1109/tiv.2024.3488793" target="_blank" rel="noopener noreferrer">KoMA</a> (TIV),
+    <a href="https://arxiv.org/abs/2312.04316" target="_blank" rel="noopener noreferrer">Knowledge-Driven Autonomous Driving</a> (arXiv),
+    <a href="https://doi.org/10.1109/iccv51701.2025.02500" target="_blank" rel="noopener noreferrer">DriveArena</a> (ICCV),
+    <a href="https://doi.org/10.1109/iros61738.2026.11776486" target="_blank" rel="noopener noreferrer">SymDrive</a> (IROS),
+    <a href="https://doi.org/10.1109/itsc57777.2023.10422219" target="_blank" rel="noopener noreferrer">LimSim Simulator</a> (ITSC),
+    <a href="https://doi.org/10.1109/iv55156.2024.10588848" target="_blank" rel="noopener noreferrer">LimSim++</a> (IV),
+    <a href="https://arxiv.org/abs/2402.03830" target="_blank" rel="noopener noreferrer">OASim</a> (arXiv),
+    <a href="https://doi.org/10.65109/uwgl4651" target="_blank" rel="noopener noreferrer">Multi-Vehicle Decision-Making</a> (AAMAS),
+    <a href="https://doi.org/10.1109/mits.2023.3342308" target="_blank" rel="noopener noreferrer">SVO Decision-Making</a> (ITSM),
+    <a href="https://doi.org/10.1016/j.physa.2023.128914" target="_blank" rel="noopener noreferrer">V2X Path Planning</a> (Physica A),
+    <a href="https://doi.org/10.1360/ssi-2023-0313" target="_blank" rel="noopener noreferrer">Autonomous Driving Data Ecosystem</a> (SSI).
+  </div>
 </div>
 
-  
-  <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Apr, 2026&nbsp;</span> · <span class="timeline-role">Heta</span> (The multimodal knowledge engine for AI agents) has been released (<a href="https://knowledgexlab.github.io/Heta/">Docs</a> and <a href="https://github.com/KnowledgeXLab/Heta">Code</a>)</div>
+<div class="timeline-item">
+  <div class="timeline-header">
+    <span class="timeline-period">2015-2024</span> &middot;
+    <span class="timeline-role">Traffic Research</span> &mdash;
+    <a href="https://doi.org/10.1016/j.tranpol.2024.03.006" target="_blank" rel="noopener noreferrer">TrafficGPT</a> (TP),
+    <a href="https://doi.org/10.1109/iv55156.2024.10588374" target="_blank" rel="noopener noreferrer">AccidentGPT</a> (IV),
+    <a href="https://doi.org/10.1109/tits.2025.3592741" target="_blank" rel="noopener noreferrer">TrafficMCTS</a> (TITS),
+    <a href="https://doi.org/10.1109/tvt.2025.3565197" target="_blank" rel="noopener noreferrer">EnsembleFollower</a> (TVT),
+    <a href="https://doi.org/10.1016/j.aap.2023.107445" target="_blank" rel="noopener noreferrer">Driving Style Extraction</a> (AAP),
+    <a href="https://doi.org/10.1016/j.trc.2015.11.002" target="_blank" rel="noopener noreferrer">Spatiotemporal KNN</a> (TRC),
+    <a href="https://doi.org/10.1109/tits.2018.2882814" target="_blank" rel="noopener noreferrer">Transferable RBF</a> (TITS),
+    <a href="https://doi.org/10.1016/j.trc.2019.12.018" target="_blank" rel="noopener noreferrer">Cooperative Traffic Organization</a> (TRC),
+    <a href="https://doi.org/10.1016/j.eswa.2023.121073" target="_blank" rel="noopener noreferrer">Adaptive Signal Control</a> (ESWA),
+    <a href="https://doi.org/10.26599/jicv.2023.9210008" target="_blank" rel="noopener noreferrer">Hybrid Intersection Management</a> (JICV),
+    <a href="https://doi.org/10.1061/jtepbs.teeng-7875" target="_blank" rel="noopener noreferrer">Trajectory Guidance</a> (JTEA),
+    <a href="https://doi.org/10.1016/j.geits.2024.100159" target="_blank" rel="noopener noreferrer">Spatiotemporal A*</a> (GEIT).
   </div>
+</div>
 
-  <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Oct, 2025&nbsp;</span> · <span class="timeline-role">MUSE</span> (Learning on the Job: An Experience-Driven Self-Evolving Agent for Long-Horizon Tasks) has been released (<a href="https://github.com/KnowledgeXLab/MUSE">Code</a> and <a href="https://arxiv.org/abs/2510.08002">Paper</a>)</div>
-  </div>
-
-  <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Sep, 2025&nbsp;</span> · <span class="timeline-role">HetaRAG</span> (Hybrid Deep Retrieval-Augmented Generation across Heterogeneous Data Stores) has been released (<a href="https://github.com/KnowledgeXLab/HetaRAG">Code</a> and <a href="https://arxiv.org/pdf/2509.21336">Paper</a>)</div>
-  </div>
-
-  <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Apr, 2024&nbsp;</span> · <span class="timeline-role">InternVL 1.5</span> (An open-source multimodal large language model) has been released (<a href="https://github.com/OpenGVLab/InternVL">Code</a>, <a href="https://arxiv.org/pdf/2404.16821">Paper</a>, <a href="https://huggingface.co/OpenGVLab/InternVL-Chat-V1-5">Model</a> and <a href="https://arxiv.org/abs/2406.08418">Dataset</a>)</div>
-  </div>
-
-
-  <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Apr, 2024&nbsp;</span> · <span class="timeline-role">LimSim++</span> (A closed-loop platform for deploying multimodal llms in autonomous driving) has been released (<a href="https://github.com/PJLab-ADG/OASim">Code</a> and <a href="https://arxiv.org/pdf/2402.01246">Paper</a>)</div>
-  </div>
-
-  <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Feb, 2024&nbsp;</span> · <span class="timeline-role">OASim</span> (An open and adaptive simulator based on neural rendering for autonomous driving) has been released (<a href="https://github.com/PJLab-ADG/LimSim/tree/LimSim_plus">Code</a> and <a href="https://arxiv.org/pdf/2402.03830">Paper</a>)</div>
-  </div>
-
-  <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Dec, 2023</span> · <span class="timeline-role">Towards Knowledge-driven Autonomous Driving</span> (<a href="https://arxiv.org/abs/2312.04316">Review Paper</a>) has been released</div>
-  </div>
-
-  <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Jul, 2023&nbsp;&nbsp;</span> · <span class="timeline-role">LimSim</span> (A long-term interactive multi-scenario traffic simulator) has been released (<a href="https://github.com/PJLab-ADG/LimSim">Code</a> and <a href="https://arxiv.org/abs/2307.06648">Paper</a>)</div>
-  </div>
-
- <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">Sep, 2022&nbsp;</span> · <span class="timeline-role">
-Data Compliance Guidelines for Intelligent Connected Vehicles</span> have been released (<a href="http://www.openeglab.org.cn/assets/%E6%99%BA%E8%83%BD%E7%BD%91%E8%81%94%E6%B1%BD%E8%BD%A6%E6%95%B0%E6%8D%AE%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95.pdf">Doc</a> and <a href="http://www.openeglab.org.cn/#/solution/drive">Toolkit</a>)</div>
-  </div>
 
 </div>
 
