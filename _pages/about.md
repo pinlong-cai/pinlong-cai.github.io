@@ -64,7 +64,8 @@ I am committed to contributing to this journey, not just for the technology itse
 #### Achievements 
 
 <div class="timeline">
-
+  
+<div class="timeline-item">
   <div class="timeline-header">
     <span class="timeline-period">2024-now</span> &middot;
     <span class="timeline-role">LLM Agent</span> &mdash;
