@@ -124,18 +124,18 @@ I am committed to contributing to this journey, not just for the technology itse
   <div class="timeline-header">
     <span class="timeline-period">2015-2024</span> &middot;
     <span class="timeline-role">Traffic Research</span> &mdash;
-    <a href="https://doi.org/10.1016/j.tranpol.2024.03.006" target="_blank" rel="noopener noreferrer">TrafficGPT</a> (TP),
-    <a href="https://doi.org/10.1109/iv55156.2024.10588374" target="_blank" rel="noopener noreferrer">AccidentGPT</a> (IV),
-    <a href="https://doi.org/10.1109/tits.2025.3592741" target="_blank" rel="noopener noreferrer">TrafficMCTS</a> (TITS),
-    <a href="https://doi.org/10.1109/tvt.2025.3565197" target="_blank" rel="noopener noreferrer">EnsembleFollower</a> (TVT),
-    <a href="https://doi.org/10.1016/j.aap.2023.107445" target="_blank" rel="noopener noreferrer">Driving Style Extraction</a> (AAP),
     <a href="https://doi.org/10.1016/j.trc.2015.11.002" target="_blank" rel="noopener noreferrer">Spatiotemporal KNN</a> (TRC),
     <a href="https://doi.org/10.1109/tits.2018.2882814" target="_blank" rel="noopener noreferrer">Transferable RBF</a> (TITS),
+    <a href="https://doi.org/10.1109/tits.2025.3592741" target="_blank" rel="noopener noreferrer">TrafficMCTS</a> (TITS),
     <a href="https://doi.org/10.1016/j.trc.2019.12.018" target="_blank" rel="noopener noreferrer">Cooperative Traffic Organization</a> (TRC),
-    <a href="https://doi.org/10.1016/j.eswa.2023.121073" target="_blank" rel="noopener noreferrer">Adaptive Signal Control</a> (ESWA),
     <a href="https://doi.org/10.26599/jicv.2023.9210008" target="_blank" rel="noopener noreferrer">Hybrid Intersection Management</a> (JICV),
     <a href="https://doi.org/10.1061/jtepbs.teeng-7875" target="_blank" rel="noopener noreferrer">Trajectory Guidance</a> (JTEA),
-    <a href="https://doi.org/10.1016/j.geits.2024.100159" target="_blank" rel="noopener noreferrer">Spatiotemporal A*</a> (GEIT).
+    <a href="https://doi.org/10.1016/j.aap.2023.107445" target="_blank" rel="noopener noreferrer">Driving Style Extraction</a> (AAP),
+    <a href="https://doi.org/10.1016/j.geits.2024.100159" target="_blank" rel="noopener noreferrer">Spatiotemporal A*</a> (GEIT),
+    <a href="https://doi.org/10.1016/j.tranpol.2024.03.006" target="_blank" rel="noopener noreferrer">TrafficGPT</a> (TP),
+    <a href="https://doi.org/10.1109/iv55156.2024.10588374" target="_blank" rel="noopener noreferrer">AccidentGPT</a> (IV),
+    <a href="https://doi.org/10.1109/tvt.2025.3565197" target="_blank" rel="noopener noreferrer">EnsembleFollower</a> (TVT),
+    <a href="https://doi.org/10.1016/j.eswa.2023.121073" target="_blank" rel="noopener noreferrer">Adaptive Signal Control</a> (ESWA).
   </div>
 </div>
 
