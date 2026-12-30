@@ -61,7 +61,7 @@ I am committed to contributing to this journey, not just for the technology itse
 ---
 
 
-#### Achievements 
+#### Research Highlights 
 
 <div class="timeline">
   
