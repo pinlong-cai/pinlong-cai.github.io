@@ -160,7 +160,7 @@ I am committed to contributing to this journey, not just for the technology itse
   </div>
   
   <div class="timeline-item">
-    <div class="timeline-header"><span class="timeline-period">2020 - now</span> · <span class="timeline-role"> </span> Conference Reviewer of ACL ARR, CVPR, ICLR, IROS, ITSC, IVS, IAVVC, ICUS, TRB Annual Meeting</div>
+    <div class="timeline-header"><span class="timeline-period">2020 - now</span> · <span class="timeline-role"> </span> Conference Reviewer of ACL ARR, CVPR, ICLR, AAAI, IROS, ITSC, IVS, IAVVC, ICUS, TRB Annual Meeting</div>
   </div>
 
   <div class="timeline-item">
