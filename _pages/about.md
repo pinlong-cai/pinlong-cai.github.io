@@ -152,7 +152,7 @@ I am committed to contributing to this journey, not just for the technology itse
   <div class="timeline-header"><span class="timeline-period">2026 - now</span> · <span class="timeline-role">Doctoral Supervisor</span>, College of Computer Science and Artificial Intelligence, Fudan University</div>
 </div>
   <div class="timeline-item">
-  <div class="timeline-header"><span class="timeline-period">2026 - now</span> · <span class="timeline-role">Area Chair</span>, ICLR and ICML, responsible for meta-reviewing and coordinating review discussion for conference submissions</div>
+  <div class="timeline-header"><span class="timeline-period">2026 - now</span> · <span class="timeline-role">Area Chair</span> of ICLR, ICML, responsible for meta-reviewing and coordinating review discussion for conference submissions</div>
 </div>
 
   <div class="timeline-item">
