@@ -148,7 +148,9 @@ I am committed to contributing to this journey, not just for the technology itse
 #### Academic Services
 
 <div class="timeline">
-  
+  <div class="timeline-item">
+  <div class="timeline-header"><span class="timeline-period">2026 - now</span> · <span class="timeline-role">Doctoral Supervisor</span>, College of Computer Science and Artificial Intelligence, Fudan University</div>
+</div>
   <div class="timeline-item">
   <div class="timeline-header"><span class="timeline-period">2020 - now</span> · <span class="timeline-role"> </span> Journal reviewer of TPAMI, TKDE, TNNLS, TMM, TAI, ACM TIST, ACM TKDD, Info Fusion, Proc. IEEE, TITS, TR-C, TII, TVT, TCYB</div>
   </div>
